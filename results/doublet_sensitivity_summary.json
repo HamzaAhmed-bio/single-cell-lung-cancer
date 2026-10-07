@@ -1,0 +1,7 @@
+{
+  "cells_without_predicted_doublets": 75818,
+  "donor_pairs": 10,
+  "shared_genes": 13729,
+  "logFC_spearman": 0.988,
+  "significant_both": 3932
+}

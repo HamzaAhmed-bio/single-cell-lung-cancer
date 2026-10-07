@@ -1,0 +1,31 @@
+{
+  "passed": 26,
+  "checks": [
+    "Unique selected cell manifest: 80,576 cells",
+    "Ten donor pairs and twenty samples",
+    "Exact paired tissue design",
+    "Embedding cells are unique retained cells",
+    "Exactly 1,500 embedding cells per sample",
+    "UMAP coordinates are finite",
+    "Composition denominators sum to one per sample",
+    "Composition uses the entire retained cohort",
+    "Independent paired permutation calculation: T lymphocytes",
+    "Independent paired permutation calculation: B lymphocytes",
+    "Independent paired permutation calculation: NK cells",
+    "Independent paired permutation calculation: Myeloid cells",
+    "Independent paired permutation calculation: MAST cells",
+    "Composition BH correction",
+    "Unique tested pseudobulk genes",
+    "Independent expression BH correction",
+    "Pseudobulk UMI totals match myeloid cell counts",
+    "Pseudobulk contains nonnegative integer raw counts",
+    "One doublet assessment per retained cell",
+    "Valid doublet scores and classes",
+    "Ten leave-one-donor-out models each retain nine pairs",
+    "Valid donor robustness summary measures",
+    "Pathway BH correction",
+    "Report contains its figure images without external file dependencies",
+    "Review ZIP integrity",
+    "Review ZIP excludes large raw matrices and serialized models"
+  ]
+}

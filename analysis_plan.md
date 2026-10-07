@@ -1,0 +1,21 @@
+# Project 3: paired lung cancer single-cell study
+
+Plan recorded 2026-10-06, before expression analysis.
+
+## Question and starting point
+How do captured cellular composition and myeloid transcription differ between lung tumors and matched non-tumor lung? Reanalyze public GSE131907 raw UMI counts and published cell annotations (Kim et al., Nature Communications 2020, doi:10.1038/s41467-020-16164-1). This is a secondary exploratory analysis, not a new patient study or clinical test.
+
+The metadata audit found 208,506 unique cells in 58 samples from 44 donors. All sample cell counts and tissue origins agree between the author's annotation and feature summary. Select every donor with exactly one nLung and one tLung sample: 10 donors, 20 samples, 80,576 cells before additional QC. Selection uses donor IDs, not barcode suffix assumptions. Metastatic sites, effusions, and unmatched samples are excluded. Published labels are external author annotations, not independent discoveries from this analysis.
+
+## Experimental unit and endpoints
+The donor is the biological replicate. Tissue is paired within donor. Cells are observations nested in samples, not independent biological replicates. Primary endpoints are paired immune-cell composition differences and myeloid donor-level pseudobulk expression. This small cohort supports exploratory associations, not generalizable diagnostic performance or causal claims.
+
+1. Inspect per-sample detected genes, total UMIs and mitochondrial fraction. Choose and record QC thresholds after inspecting these distributions, before contrasts. Retain original counts and all QC decisions. Doublet calls are model-dependent review signals and sensitivity-analysis inputs because data have already undergone author filtering. Empty droplets are unavailable; ambient RNA is not directly estimated.
+2. Run Seurat normalization, variable-gene selection, PCA, neighbor clustering and seeded UMAP on a deterministic sample-balanced subset (at most 1,500 QC-passing cells per sample). Use this subset only for exploratory visualization and marker review, never composition or pseudobulk inference. Begin without batch integration; inspect donor and sample structure explicitly. UMAP separation is not statistical evidence or proof of malignancy.
+3. Preserve published broad labels and assess canonical marker expression. Record uncertainty rather than force new fine-grained annotations. Epithelial cells are not automatically malignant. Cluster markers will be descriptive expression/detection contrasts without cell-level significance claims.
+4. Calculate broad composition using all retained captured cells per sample. Primary immune fractions use T, B, NK, myeloid and mast cells as their denominator. Test paired differences by exact donor sign-flip permutation, with BH adjustment across the five labels. Interpret composition as captured-cell fractions, not true tissue abundance; dissociation and capture bias can differ by tissue.
+5. Sum raw myeloid counts within each sample, require at least 30 cells per sample and six complete donor pairs. Fit edgeR quasi-likelihood models with donor and condition terms (tumor minus non-tumor), expression filtering and TMM normalization. Report effect sizes, full results, BH FDR and diagnostics. If the design is rank deficient or pairing inadequate, omit inferential claims.
+6. If valid pseudobulk results are available, test ranked pathway enrichment with a documented gene-set source, gene overlap, seed and multiple-testing correction. Pathways are exploratory and do not validate a clinical mechanism.
+
+## Evidence and limits
+Deliver source URLs/checksums, sample and cell manifests, filtering summaries, package versions, scripts, figures, result tables and a readable report. Exact counts must reconcile across stages; donor pairing and count/annotation joins must validate. Unknown technical factors remain limitations rather than invented covariates. Published processing, selected gene reference, chemistry and prior filtering should be recorded from the original study where available. No raw-read alignment, independent cohort validation, CNV-based malignancy calling, treatment-response inference or admission guarantee is part of this project.

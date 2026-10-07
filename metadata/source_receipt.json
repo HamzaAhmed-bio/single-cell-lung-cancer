@@ -1,0 +1,17 @@
+{
+  "retrieved_utc": "2026-10-06T05:56:49.364761+00:00",
+  "files": [
+    {
+      "file": "GSE131907_Lung_Cancer_cell_annotation.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE131nnn/GSE131907/suppl/GSE131907_Lung_Cancer_cell_annotation.txt.gz",
+      "bytes": 1886187,
+      "sha256": "9d017652a31a489c1f62cacc436936d48a5b07bb554fc0dbe602da7474532205"
+    },
+    {
+      "file": "GSE131907_Lung_Cancer_Feature_Summary.xlsx",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE131nnn/GSE131907/suppl/GSE131907_Lung_Cancer_Feature_Summary.xlsx",
+      "bytes": 19500,
+      "sha256": "27bec6d22d2658e5cccab2bdd463e7b4e4ba342f795bdeb07fdb3f68084ff8e4"
+    }
+  ]
+}

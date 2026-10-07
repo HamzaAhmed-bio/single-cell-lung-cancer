@@ -1,0 +1,209 @@
+V1,V2,N
+0,B lymphocytes,16
+1,B lymphocytes,1
+2,B lymphocytes,1
+3,B lymphocytes,4
+4,B lymphocytes,3
+5,B lymphocytes,0
+6,B lymphocytes,0
+7,B lymphocytes,0
+8,B lymphocytes,1013
+9,B lymphocytes,1
+10,B lymphocytes,14
+11,B lymphocytes,0
+12,B lymphocytes,0
+13,B lymphocytes,0
+14,B lymphocytes,0
+15,B lymphocytes,466
+16,B lymphocytes,0
+17,B lymphocytes,0
+18,B lymphocytes,0
+19,B lymphocytes,0
+20,B lymphocytes,1
+21,B lymphocytes,13
+22,B lymphocytes,0
+23,B lymphocytes,0
+24,B lymphocytes,0
+25,B lymphocytes,46
+0,Endothelial cells,0
+1,Endothelial cells,2
+2,Endothelial cells,2
+3,Endothelial cells,1
+4,Endothelial cells,1
+5,Endothelial cells,0
+6,Endothelial cells,0
+7,Endothelial cells,0
+8,Endothelial cells,0
+9,Endothelial cells,0
+10,Endothelial cells,0
+11,Endothelial cells,0
+12,Endothelial cells,0
+13,Endothelial cells,0
+14,Endothelial cells,591
+15,Endothelial cells,0
+16,Endothelial cells,0
+17,Endothelial cells,0
+18,Endothelial cells,0
+19,Endothelial cells,0
+20,Endothelial cells,0
+21,Endothelial cells,1
+22,Endothelial cells,0
+23,Endothelial cells,1
+24,Endothelial cells,120
+25,Endothelial cells,0
+0,Epithelial cells,2
+1,Epithelial cells,7
+2,Epithelial cells,2
+3,Epithelial cells,3
+4,Epithelial cells,0
+5,Epithelial cells,1087
+6,Epithelial cells,0
+7,Epithelial cells,1070
+8,Epithelial cells,0
+9,Epithelial cells,0
+10,Epithelial cells,1
+11,Epithelial cells,1
+12,Epithelial cells,746
+13,Epithelial cells,0
+14,Epithelial cells,0
+15,Epithelial cells,3
+16,Epithelial cells,336
+17,Epithelial cells,297
+18,Epithelial cells,262
+19,Epithelial cells,2
+20,Epithelial cells,225
+21,Epithelial cells,3
+22,Epithelial cells,141
+23,Epithelial cells,1
+24,Epithelial cells,0
+25,Epithelial cells,0
+0,Fibroblasts,0
+1,Fibroblasts,2
+2,Fibroblasts,1
+3,Fibroblasts,0
+4,Fibroblasts,0
+5,Fibroblasts,1
+6,Fibroblasts,1081
+7,Fibroblasts,0
+8,Fibroblasts,0
+9,Fibroblasts,0
+10,Fibroblasts,0
+11,Fibroblasts,0
+12,Fibroblasts,1
+13,Fibroblasts,0
+14,Fibroblasts,0
+15,Fibroblasts,0
+16,Fibroblasts,0
+17,Fibroblasts,0
+18,Fibroblasts,0
+19,Fibroblasts,0
+20,Fibroblasts,1
+21,Fibroblasts,0
+22,Fibroblasts,0
+23,Fibroblasts,121
+24,Fibroblasts,0
+25,Fibroblasts,0
+0,MAST cells,1
+1,MAST cells,7
+2,MAST cells,0
+3,MAST cells,0
+4,MAST cells,0
+5,MAST cells,0
+6,MAST cells,0
+7,MAST cells,0
+8,MAST cells,0
+9,MAST cells,0
+10,MAST cells,1
+11,MAST cells,886
+12,MAST cells,0
+13,MAST cells,0
+14,MAST cells,1
+15,MAST cells,2
+16,MAST cells,0
+17,MAST cells,0
+18,MAST cells,0
+19,MAST cells,0
+20,MAST cells,0
+21,MAST cells,3
+22,MAST cells,0
+23,MAST cells,1
+24,MAST cells,0
+25,MAST cells,0
+0,Myeloid cells,6
+1,Myeloid cells,4134
+2,Myeloid cells,0
+3,Myeloid cells,2510
+4,Myeloid cells,1
+5,Myeloid cells,1
+6,Myeloid cells,0
+7,Myeloid cells,1
+8,Myeloid cells,3
+9,Myeloid cells,941
+10,Myeloid cells,907
+11,Myeloid cells,3
+12,Myeloid cells,0
+13,Myeloid cells,0
+14,Myeloid cells,1
+15,Myeloid cells,2
+16,Myeloid cells,0
+17,Myeloid cells,0
+18,Myeloid cells,0
+19,Myeloid cells,238
+20,Myeloid cells,1
+21,Myeloid cells,7
+22,Myeloid cells,0
+23,Myeloid cells,0
+24,Myeloid cells,1
+25,Myeloid cells,37
+0,NK cells,50
+1,NK cells,0
+2,NK cells,2580
+3,NK cells,0
+4,NK cells,11
+5,NK cells,0
+6,NK cells,0
+7,NK cells,0
+8,NK cells,1
+9,NK cells,0
+10,NK cells,0
+11,NK cells,0
+12,NK cells,0
+13,NK cells,0
+14,NK cells,0
+15,NK cells,0
+16,NK cells,0
+17,NK cells,0
+18,NK cells,0
+19,NK cells,0
+20,NK cells,1
+21,NK cells,28
+22,NK cells,0
+23,NK cells,1
+24,NK cells,0
+25,NK cells,0
+0,T lymphocytes,5918
+1,T lymphocytes,0
+2,T lymphocytes,1322
+3,T lymphocytes,5
+4,T lymphocytes,1799
+5,T lymphocytes,0
+6,T lymphocytes,5
+7,T lymphocytes,0
+8,T lymphocytes,12
+9,T lymphocytes,0
+10,T lymphocytes,4
+11,T lymphocytes,2
+12,T lymphocytes,2
+13,T lymphocytes,658
+14,T lymphocytes,2
+15,T lymphocytes,25
+16,T lymphocytes,0
+17,T lymphocytes,0
+18,T lymphocytes,2
+19,T lymphocytes,0
+20,T lymphocytes,4
+21,T lymphocytes,175
+22,T lymphocytes,1
+23,T lymphocytes,0
+24,T lymphocytes,0
+25,T lymphocytes,1

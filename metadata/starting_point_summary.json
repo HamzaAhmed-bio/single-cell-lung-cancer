@@ -1,0 +1,13 @@
+{
+  "accession": "GSE131907",
+  "full_cells": 208506,
+  "full_samples": 58,
+  "full_donors": 44,
+  "paired_donors": 10,
+  "selected_samples": 20,
+  "selected_cells": 80576,
+  "selection": "All donors with exactly one nLung and one tLung sample in published metadata",
+  "cell_counts_match_published_summary": true,
+  "cell_identifiers_unique": true,
+  "labels": "Published author labels; not new independently inferred annotations"
+}

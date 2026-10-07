@@ -1,0 +1,9 @@
+data/
+models/
+.venv/
+.r-library/
+__pycache__/
+*.pyc
+*.rds
+*.partial
+.ipynb_checkpoints/

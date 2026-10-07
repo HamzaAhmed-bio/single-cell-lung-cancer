@@ -1,0 +1,15 @@
+args <- commandArgs(trailingOnly=TRUE)
+stopifnot(length(args)==1)
+lib <- normalizePath(args[1], mustWork=FALSE)
+dir.create(lib, recursive=TRUE, showWarnings=FALSE)
+.libPaths(c(lib,.libPaths()))
+options(repos=c(CRAN='https://cloud.r-project.org'), timeout=1200, Ncpus=2)
+needed <- c('Seurat','data.table','jsonlite','BiocManager','rmarkdown','knitr','R.utils')
+missing <- needed[!vapply(needed,requireNamespace,logical(1),quietly=TRUE)]
+if (length(missing)) install.packages(missing,lib=lib,type='binary')
+bio <- c('edgeR','limma','fgsea','scDblFinder')
+missing <- bio[!vapply(bio,requireNamespace,logical(1),quietly=TRUE)]
+if (length(missing)) BiocManager::install(missing,lib=lib,ask=FALSE,update=FALSE,type='binary')
+stopifnot(all(vapply(c(needed,bio),requireNamespace,logical(1),quietly=TRUE)))
+cat('R setup complete\n')
+print(sessionInfo())

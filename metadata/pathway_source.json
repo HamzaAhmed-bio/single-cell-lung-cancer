@@ -1,0 +1,7 @@
+{
+  "hallmark_2020.gmt": {
+    "source": "https://maayanlab.cloud/Enrichr/geneSetLibrary?mode=text&libraryName=MSigDB_Hallmark_2020",
+    "sha256": "4cee9f498ae40c787cd8e26ba7419c7829e0a65f619b971c6f45afe36ab6efed",
+    "provenance": "Exact saved Hallmark snapshot reused from Project 1"
+  }
+}

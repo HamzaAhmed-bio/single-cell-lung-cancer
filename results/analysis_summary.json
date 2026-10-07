@@ -1,0 +1,9 @@
+{
+  "retained_cells": 80576,
+  "embedding_cells": 30000,
+  "donor_pairs": 10,
+  "genes_tested": 14065,
+  "genes_FDR05": 4386,
+  "genes_FDR05_logFC1": 2011,
+  "clusters": 26
+}
