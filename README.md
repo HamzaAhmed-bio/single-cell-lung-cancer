@@ -1,12 +1,28 @@
-# Project 3 — Single-cell lung cancer analysis
+# Single-cell analysis of paired lung tumor and non-tumor tissue
 
-An exploratory reanalysis of GSE131907 comparing matched tumor and non-tumor lung. Core analysis uses **R and Seurat**, with donor-paired edgeR pseudobulk inference. Published cell labels are explicitly attributed to the original authors.
+**How does immune cell composition differ between tumor and non-tumor lung from the same donor?**
 
-**Completed analysis:** 80,576 cells, 10 paired donors, 30,000 cells in the balanced Seurat embedding, and 26 passed validation checks.
+Four of five immune cell comparisons passed a 5% false discovery rate threshold. The study used **80,576 cells across 20 samples from 10 donors** in GSE131907. Each donor contributed one matched pair for inference.
 
-![Published labels on the Seurat UMAP](figures/08_umap_labels.png)
+[Research summary](Research_Summary.md) · [Analysis plan](analysis_plan.md) · [Paired tests](results/immune_composition_tests.csv) · [Validation notes](validation_notes.md) · [Full report](Research_Report.html)
 
-Start with the [research summary](Research_Summary.md), download and open the [full report](Research_Report.html), or use the [learning guide](Learning_Guide.md).
+## What changed across donors?
+
+![Paired immune cell proportions for the ten matched donors](figures/03_paired_immune.png)
+
+| Analysis | Result | Interpretation |
+| --- | --- | --- |
+| Paired immune composition | T cells, B cells, NK cells, and myeloid cells passed FDR < 0.05. Mast cells did not. | These proportions describe cells captured during sampling. |
+| Myeloid pseudobulk with edgeR | 4,386 of 14,065 tested genes passed FDR < 0.05. | Differences in myeloid subtype proportions may explain part of the signal. |
+| Sensitivity analysis | After excluding predicted doublets, log₂ fold changes had a Spearman correlation of 0.988 with the primary estimates. | Leaving out one donor pair at a time gave correlations of 0.984 to 0.994. |
+
+[Myeloid expression results](results/myeloid_pseudobulk_DE.csv) · [Doublet analysis](results/doublet_sensitivity_summary.json) · [Donor sensitivity](results/leave_one_donor_out.csv)
+
+## How to read the cell map
+
+![Published cell annotations on the Seurat UMAP](figures/08_umap_labels.png)
+
+The Seurat embedding shows a balanced subset of 30,000 cells. Labels come from the original study. The composition analysis used every retained cell, and the paired tests used donors as the independent units.
 
 ## Read first
 
@@ -37,7 +53,7 @@ For the recorded run, doublet scoring was split into three independent sample gr
 
 ## Interpretation boundaries
 
-This is an AI-assisted portfolio analysis of an existing dataset. It is not an independent wet-lab study, clinical validation, a peer-reviewed publication, or evidence that every epithelial cell is malignant. Broad myeloid changes can reflect different myeloid subtypes as well as within-subtype expression. Cell composition reflects captured cells and tissue-processing bias. Donor pairing reduces between-person variation but does not eliminate all confounding. Understand and review the analysis before representing it as your work in an application or interview.
+This is an AI-assisted portfolio analysis of an existing dataset. It is not an independent wet-lab study, clinical validation, a peer-reviewed publication, or evidence that every epithelial cell is malignant. Broad myeloid changes can reflect different myeloid subtypes as well as within-subtype expression. Cell composition reflects captured cells and tissue-processing bias. Donor pairing reduces between-person variation but does not eliminate all confounding.
 
 ## Sources
 
@@ -48,7 +64,6 @@ This is an AI-assisted portfolio analysis of an existing dataset. It is not an i
 - scDblFinder: https://bioconductor.org/packages/scDblFinder/
 - Hallmark 2020 snapshot: https://maayanlab.cloud/Enrichr/geneSetLibrary?mode=text&libraryName=MSigDB_Hallmark_2020
 
-## Related research projects
+## More research
 
-- [Project 1: TCGA-LUAD expression and survival](https://github.com/HamzaAhmed-bio/tcga-luad-expression-survival)
-- [Project 2: Erlotinib response prediction](https://github.com/HamzaAhmed-bio/erlotinib-drug-response-prediction)
+[Hamza Ahmed](https://github.com/HamzaAhmed-bio) · [Erlotinib response prediction](https://github.com/HamzaAhmed-bio/erlotinib-drug-response-prediction) · [Lung adenocarcinoma and survival](https://github.com/HamzaAhmed-bio/tcga-luad-expression-survival)
