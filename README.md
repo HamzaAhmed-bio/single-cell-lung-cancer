@@ -2,7 +2,9 @@
 
 **How does immune cell composition differ between tumor and non-tumor lung from the same donor?**
 
-Four of five immune cell comparisons passed a 5% false discovery rate threshold. The study used **80,576 cells across 20 samples from 10 donors** in GSE131907. Each donor contributed one matched pair for inference.
+T cells made up **52.1% of captured immune cells in tumor samples versus 31.3% in matched non-tumor lung**, on average. The mean paired difference was 20.8 percentage points (FDR = 0.016). Four of five immune cell comparisons passed the 5% false discovery rate threshold.
+
+The analysis included [80,576 cells across 20 samples](results/cell_composition.csv) from 10 donors in GSE131907. Each donor contributed one matched pair. For each sample, the immune cell denominator included T, B, NK, myeloid, and mast cells.
 
 [Research summary](Research_Summary.md) · [Analysis plan](analysis_plan.md) · [Paired tests](results/immune_composition_tests.csv) · [Validation notes](validation_notes.md) · [Full report](Research_Report.html)
 
